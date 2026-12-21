@@ -1,0 +1,20 @@
+# Local-first ARA 2892 — Archivist · Old Photography
+.DS_Store
+Thumbs.db
+*.local
+.env
+.env.*
+!.env.example
+node_modules/
+coverage/
+dist/
+build/
+.cache/
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+# Private catalogue data and photograph collections stay local
+private/
+catalogue.local.md
